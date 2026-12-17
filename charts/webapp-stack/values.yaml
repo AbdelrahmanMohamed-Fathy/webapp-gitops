@@ -23,8 +23,3 @@ storage:
     size: 2Gi
   pvc:
     size: 2Gi
-
-providers:
-  kubernetesIngress:
-    publishedService:
-      enabled: true
